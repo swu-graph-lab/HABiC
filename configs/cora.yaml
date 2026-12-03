@@ -1,0 +1,16 @@
+dataset: Cora
+hidden_dim_e: 512
+hidden_dim_c: 256
+num_mp: 1
+topk_graph: 200
+candidate_size: 512
+lambda_cut: 1.0
+lambda_ortho: 0.5
+lambda_rec: 0.0005
+ppr_restart: 0.1
+ppr_steps: 15
+beta: 0.7
+lr: 0.0003
+epochs: 200
+temp: 1.0
+max_col_degree: 200

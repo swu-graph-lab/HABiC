@@ -1,0 +1,4 @@
+* text=auto eol=lf
+datasets/** -text
+*.png binary
+*.npz binary

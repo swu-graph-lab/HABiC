@@ -1,0 +1,16 @@
+dataset: BlogCatalog
+hidden_dim_e: 512
+hidden_dim_c: 128
+num_mp: 1
+topk_graph: 300
+candidate_size: 1024
+lambda_cut: 1.0
+lambda_ortho: 5.0
+lambda_rec: 0.001
+ppr_restart: 0.5
+ppr_steps: 5
+beta: 0.9
+lr: 0.001
+epochs: 200
+temp: 1.0
+max_col_degree: 200

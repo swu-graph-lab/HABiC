@@ -1,0 +1,16 @@
+dataset: CLASSIC4
+hidden_dim_e: 384
+hidden_dim_c: 128
+num_mp: 1
+temp: 1.0
+topk_graph: 400
+candidate_size: 512
+max_col_degree: 200
+ppr_restart: 0.1
+ppr_steps: 15
+beta: 0.7
+lr: 0.0005
+epochs: 200
+lambda_ortho: 1.0
+lambda_cut: 0.5
+lambda_rec: 0.005

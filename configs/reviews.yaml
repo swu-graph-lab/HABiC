@@ -1,0 +1,16 @@
+dataset: REVIEWS
+hidden_dim_e: 512
+hidden_dim_c: 32
+num_mp: 1
+topk_graph: 500
+candidate_size: 768
+lambda_cut: 2.0
+lambda_ortho: 2.0
+lambda_rec: 0.0005
+ppr_restart: 0.1
+ppr_steps: 12
+beta: 0.75
+lr: 0.003
+epochs: 200
+temp: 1.0
+max_col_degree: 200
